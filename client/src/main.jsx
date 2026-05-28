@@ -8,7 +8,7 @@ const BOARD_SIZE = 15;
 const EMPTY = 0;
 const BLACK = 1;
 const WHITE = 2;
-const SERVER_URL = "ws://localhost:8080";
+const SERVER_URL = "wss://omok-online-server.onrender.com";
 
 function createBoard() {
   return Array.from({ length: BOARD_SIZE }, () => Array(BOARD_SIZE).fill(EMPTY));
